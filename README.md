@@ -1,1 +1,1 @@
-# galaxy-mobile-apk
+# Galaxy для Android
